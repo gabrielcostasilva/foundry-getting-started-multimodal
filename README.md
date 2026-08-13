@@ -6,4 +6,4 @@ Two dependencies are required: `azure-ai-projects` and `azure-identity`. All oth
 
 ## THIS BRANCH
 
-This branch shows how to send text and (local) image inputs to a multimodal model. 
+This branch uses a [public URL](https://images.pdimagearchive.org/collections/halloween-postcards/halloween-card-37.jpg) instead of a local image. Base64 and public URL are the only two acceptable approaches.
