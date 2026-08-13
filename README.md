@@ -7,3 +7,9 @@ Two dependencies are required: `azure-ai-projects` and `azure-identity`. All oth
 ## THIS BRANCH
 
 This branch shows how to send text and (local) image inputs to a multimodal model. 
+
+## Branches
+
+Other branches extend this project as follows:
+
+[public-url](https://github.com/gabrielcostasilva/foundry-getting-started-multimodal/tree/public-url) replaces the local image with a public URL.
